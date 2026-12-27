@@ -15,7 +15,12 @@ import ru.mako.visual.module.impl.AutoSprintModule;
 import ru.mako.visual.module.impl.ChinaHatModule;
 import ru.mako.visual.module.impl.CustomCrosshairModule;
 import ru.mako.visual.module.impl.FullBrightModule;
+import ru.mako.visual.module.impl.HitEffectsModule;
 import ru.mako.visual.module.impl.HitboxModule;
+import ru.mako.visual.module.impl.JumpCircleModule;
+import ru.mako.visual.module.impl.KillEffectsModule;
+import ru.mako.visual.module.impl.SwingAnimationModule;
+import ru.mako.visual.module.impl.TargetESPModule;
 import ru.mako.visual.module.impl.TrailsModule;
 import ru.mako.visual.module.impl.ZoomModule;
 
@@ -39,6 +44,11 @@ public final class MakoVisualClient implements ClientModInitializer {
 		modules.register(new FullBrightModule());
 		modules.register(new CustomCrosshairModule());
 		modules.register(new ZoomModule());
+		modules.register(new JumpCircleModule());
+		modules.register(new HitEffectsModule());
+		modules.register(new KillEffectsModule());
+		modules.register(new TargetESPModule());
+		modules.register(new SwingAnimationModule());
 
 		ConfigManager.get().load(modules);
 

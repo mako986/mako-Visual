@@ -80,6 +80,53 @@
         "sensitivity": true,
         "sensitivityFactor": 0.5
       }
+    },
+    "jumpcircle": {
+      "enabled": false,
+      "settings": {
+        "color": "#53B4FF",
+        "radius": 1.35,
+        "duration": 0.7,
+        "blend": true,
+        "depth": true
+      }
+    },
+    "hiteffects": {
+      "enabled": false,
+      "settings": {
+        "type": "SPARKS",
+        "color": "#FFC24D",
+        "count": 12,
+        "duration": 0.4
+      }
+    },
+    "killeffects": {
+      "enabled": false,
+      "settings": {
+        "type": "BURST",
+        "color": "#FF5A6E",
+        "duration": 1.0
+      }
+    },
+    "targetesp": {
+      "enabled": false,
+      "settings": {
+        "style": "BOTH",
+        "color": "#53B4FF",
+        "opacity": 0.85
+      }
+    },
+    "swing animation": {
+      "enabled": false,
+      "settings": {
+        "style": "SLASH",
+        "speed": 1.4,
+        "scale": 1.0,
+        "offsetX": 0.0,
+        "offsetY": 0.0,
+        "offsetZ": 0.0,
+        "keepBaseBob": true
+      }
     }
   }
 }
