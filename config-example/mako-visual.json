@@ -1,0 +1,85 @@
+{
+  "displayName": "mako Visual",
+  "modId": "mako-visual",
+  "configVersion": 1,
+  "openKey": {
+    "key": 344,
+    "modifiers": 0,
+    "display": "Right Shift"
+  },
+  "hudEnabled": true,
+  "modules": {
+    "china_hat": {
+      "enabled": false,
+      "settings": {
+        "color": "#2F8FFF",
+        "colorTop": "#A06BFF",
+        "gradient": true,
+        "radius": 0.55,
+        "height": 0.45,
+        "opacity": 0.8,
+        "showFirstPerson": false,
+        "onlyPlayers": false,
+        "segments": 32
+      }
+    },
+    "trails": {
+      "enabled": false,
+      "settings": {
+        "color": "#53B4FF",
+        "colorTail": "#8A5CFF",
+        "gradient": true,
+        "opacity": 0.85,
+        "length": 1.6,
+        "width": 0.22,
+        "core": true
+      }
+    },
+    "hitbox": {
+      "enabled": false,
+      "settings": {
+        "mode": "ALL",
+        "lineWidth": 2.0,
+        "playerColor": "#3DA5FF",
+        "enemyColor": "#FF4D5E",
+        "mobColor": "#8FE36B",
+        "fill": false,
+        "fillOpacity": 0.15,
+        "lookVector": true
+      }
+    },
+    "auto_sprint": {
+      "enabled": false,
+      "settings": {}
+    },
+    "fullbright": {
+      "enabled": false,
+      "settings": {}
+    },
+    "custom_crosshair": {
+      "enabled": false,
+      "settings": {
+        "style": "CROSS",
+        "size": 10,
+        "thickness": 2,
+        "gap": 3,
+        "color": "#FFFFFF"
+      }
+    },
+    "zoom": {
+      "enabled": false,
+      "settings": {
+        "mode": "HOLD",
+        "key": {
+          "key": 67,
+          "modifiers": 0,
+          "display": "C"
+        },
+        "factor": 3.0,
+        "smooth": 0.15,
+        "sensitivity": true,
+        "sensitivityFactor": 0.5
+      }
+    }
+  }
+}

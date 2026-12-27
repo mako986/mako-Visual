@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "mako-visual",
+	"version": "${version}",
+	"name": "mako Visual",
+	"description": "mako Visual — клиентский набор визуалов для Minecraft 26.2: China Hat, Trails, Hitbox, AutoSprint, FullBright, CustomCrosshair и Zoom, собственное синее меню и экран загрузки.",
+	"authors": [
+		"mako Launcher"
+	],
+	"license": "MIT",
+	"icon": "assets/mako-visual/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"ru.mako.visual.client.MakoVisualClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "mako-visual.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": ">=0.161.2"
+	}
+}

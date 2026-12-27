@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "ru.mako.visual.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"CameraMixin",
+		"GuiMixin",
+		"KeyboardHandlerMixin",
+		"LevelLoadingScreenMixin",
+		"LightmapRenderStateExtractorMixin",
+		"MouseHandlerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
