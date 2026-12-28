@@ -10,7 +10,8 @@
 		"LevelLoadingScreenMixin",
 		"LightmapRenderStateExtractorMixin",
 		"MouseHandlerMixin",
-		"MultiPlayerGameModeMixin"
+		"MultiPlayerGameModeMixin",
+		"ScreenEffectRendererMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
